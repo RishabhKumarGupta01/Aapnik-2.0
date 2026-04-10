@@ -1,0 +1,2 @@
+ALTER TABLE public.shops ADD COLUMN IF NOT EXISTS email text DEFAULT NULL;
+ALTER TABLE public.shops ADD COLUMN IF NOT EXISTS pan_number text DEFAULT NULL;

@@ -1,0 +1,1 @@
+ALTER TABLE public.products ADD COLUMN hsn_code text DEFAULT NULL;

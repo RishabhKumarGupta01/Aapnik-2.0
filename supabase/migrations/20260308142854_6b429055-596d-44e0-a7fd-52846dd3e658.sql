@@ -1,0 +1,23 @@
+
+ALTER TABLE public.sales
+ADD COLUMN IF NOT EXISTS invoice_type text,
+ADD COLUMN IF NOT EXISTS invoice_prefix text,
+ADD COLUMN IF NOT EXISTS invoice_postfix text,
+ADD COLUMN IF NOT EXISTS challan_no text,
+ADD COLUMN IF NOT EXISTS challan_date date,
+ADD COLUMN IF NOT EXISTS po_no text,
+ADD COLUMN IF NOT EXISTS po_date date,
+ADD COLUMN IF NOT EXISTS lr_no text,
+ADD COLUMN IF NOT EXISTS eway_no text,
+ADD COLUMN IF NOT EXISTS delivery_mode text,
+ADD COLUMN IF NOT EXISTS due_date date,
+ADD COLUMN IF NOT EXISTS bank_name text,
+ADD COLUMN IF NOT EXISTS terms_title text DEFAULT 'Terms and Conditions',
+ADD COLUMN IF NOT EXISTS terms_detail text,
+ADD COLUMN IF NOT EXISTS document_notes text,
+ADD COLUMN IF NOT EXISTS ship_to_address text,
+ADD COLUMN IF NOT EXISTS place_of_supply text,
+ADD COLUMN IF NOT EXISTS reverse_charge boolean DEFAULT false,
+ADD COLUMN IF NOT EXISTS round_off numeric DEFAULT 0,
+ADD COLUMN IF NOT EXISTS tcs_amount numeric DEFAULT 0,
+ADD COLUMN IF NOT EXISTS contact_person text;
